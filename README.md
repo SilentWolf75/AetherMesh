@@ -7,12 +7,10 @@
 > **On hold (December 2026).** AetherMesh is paused for the foreseeable future
 > and is not being actively developed. The code, the published firmware and the
 > [web flasher](https://silentwolf75.github.io/AetherMesh/) stay up as they are,
-> but no new releases, fixes or support are planned. In my own field testing,
-> messages between nodes were often not delivered, so don't rely on it for
-> anything that matters. The newest builds are in the `v1.3.4-beta.3`
-> pre-release; the last Stable release is `v1.3.1`. If you want a LoRa mesh that
-> works today, look at [Meshtastic](https://meshtastic.org) or
-> [MeshCore](https://github.com/meshcore-dev/MeshCore).
+> but no new releases, fixes or support are planned. The newest builds are in
+> the `v1.3.4-beta.3` pre-release; the last Stable release is `v1.3.1`. If you
+> want a LoRa mesh that works today, look at [Meshtastic](https://meshtastic.org)
+> or [MeshCore](https://github.com/meshcore-dev/MeshCore).
 
 AetherMesh is a LoRa mesh networking project with custom node firmware, an
 Android companion app, and a browser-based firmware flasher. A phone connects to
