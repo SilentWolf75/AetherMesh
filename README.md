@@ -4,6 +4,16 @@
 
 # AetherMesh
 
+> **On hold (December 2026).** AetherMesh is paused for the foreseeable future
+> and is not being actively developed. The code, the published firmware and the
+> [web flasher](https://silentwolf75.github.io/AetherMesh/) stay up as they are,
+> but no new releases, fixes or support are planned. In my own field testing,
+> messages between nodes were often not delivered, so don't rely on it for
+> anything that matters. The newest builds are in the `v1.3.4-beta.3`
+> pre-release; the last Stable release is `v1.3.1`. If you want a LoRa mesh that
+> works today, look at [Meshtastic](https://meshtastic.org) or
+> [MeshCore](https://github.com/meshcore-dev/MeshCore).
+
 AetherMesh is a LoRa mesh networking project with custom node firmware, an
 Android companion app, and a browser-based firmware flasher. A phone connects to
 a nearby node over Bluetooth LE, then that node relays messages and telemetry
@@ -238,10 +248,11 @@ this repository.
 
 ## Status
 
-AetherMesh is actively evolving hardware and app software. The Heltec, RAK,
-T-Echo, T1000-E, T-Deck, and CrowPanel targets are all present in the repository, with
-the T-Deck using a color screen UI and keyboard-driven interaction and the
-CrowPanel using a touch-ready color dashboard.
+On hold since December 2026: see the note at the top of this page. The Heltec,
+RAK, T-Echo, T1000-E, T-Deck, and CrowPanel targets all build and are in the
+repository. The hardware qualification described in
+`docs/HARDWARE-VALIDATION.md` was never completed for the `v1.3.4` betas, so
+none of them was promoted to Stable.
 
 ## Contributors
 
